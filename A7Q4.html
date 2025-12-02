@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>User Feedback Form</title>
+    <link rel="stylesheet" href="project4.css">
+</head>
+<body>
+    <div class="header-bar">
+       FEEDBACK FORM
+    </div>
+    
+    <div class="container">
+        <div class="feedback-box">
+            <h2>We Value Your Feedback</h2>
+            <p style="text-align: center; color: #666; font-style: italic; margin-bottom: 20px;">
+                Please fill out the form below to share your experience with our website and services. Your responses will help us improve our quality and user experience.
+            </p>
+
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" placeholder="Enter Your Name" id="fullName" name="fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="emailAddress">Email Address</label>
+                    <input type="email" placeholder="Enter your email" id="emailAddress" name="emailAddress" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Rate Our Service</label>
+                    <div class="radio-group">
+                        <input type="radio" id="excellent" name="serviceRate" value="excellent">
+                        <label for="excellent">Excellent</label><br>
+
+                        <input type="radio" id="good" name="serviceRate" value="good">
+                        <label for="good">Good</label><br>
+
+                        <input type="radio" id="average" name="serviceRate" value="average">
+                        <label for="average">Average</label><br>
+
+                        <input type="radio" id="poor" name="serviceRate" value="poor">
+                        <label for="poor">Poor</label><br>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Contact Method/s</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="emailContact" name="contactMethod[]" value="email">
+                        <label for="emailContact">Email</label><br>
+
+                        <input type="checkbox" id="phoneContact" name="contactMethod[]" value="phone">
+                        <label for="phoneContact">Phone</label><br>
+
+                        <input type="checkbox" id="chatContact" name="contactMethod[]" value="chat">
+                        <label for="chatContact">Chat</label><br>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="typeOfFeedback">Type of Feedback</label>
+                    <select id="typeOfFeedback" name="typeOfFeedback">
+                        <option value="website">Website Design</option>
+                        <option value="service">Customer Service</option>
+                        <option value="product">Product Quality</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="userComments">Your Comments</label>
+                    <textarea id="userComments" name="userComments" placeholder="write your feedback here..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-submit">Submit</button>
+                    <button type="reset" class="btn btn-reset">Reset</button>
+                </div>
+            </form>
+
+            <h3>Contact Information</h3>
+            <table class="contact-table">
+                <thead>
+                    <tr>
+                        <th>Department</th>
+                        <th>Email</th>
+                        <th>Phone No.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="highlight">
+                        <td>Customer Support</td>
+                        <td>support@example.com</td>
+                        <td>123-456-7891</td>
+                    </tr>
+                    <tr class="highlight1">
+                        <td>Technical Helpdesk</td>
+                        <td>helpdesk@example.com</td>
+                        <td>123-456-7892</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="footer-bar">
+        <p>&copy; 2025 Feedback Form | Created using HTML and CSS</p>
+    </div>
+</body>
+</html>
